@@ -11,8 +11,6 @@ Please contact me if you have any issues.
 
 I only ship to countries listed at checkout, due to delivery reliability and packaging-law (EPR) restrictions elsewhere. If your country isn't listed, a package forwarder in a supported country may be your best workaround.
 
-I'm on vacation 9/15-9/20. Orders placed in that time will be shipped 9/21.
-
 <html>
 <head>
   <style>
