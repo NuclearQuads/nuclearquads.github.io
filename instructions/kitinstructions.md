@@ -10,7 +10,7 @@ permalink: /instructions/kitinstructions/
 This is for the newer Fission timer. Instructions for the [NuclearHazard Core kit are here](corekitinstructions.md).
 
 ## Troubleshooting
-Having trouble with your NuclearHazard timer? Look for your issue [Troubleshooting](../troubleshooting/troubleshooting) page. If your problem isn't listed, search or ask on the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> for the best response.
+Having trouble with your NuclearHazard timer? Look for your issue [Troubleshooting](../troubleshooting/troubleshooting.md) page. If your problem isn't listed, search or ask on the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> for the best response.
 
 ## Assembly Video
 
@@ -61,7 +61,7 @@ Print without support. If you have a multi-color printer, use the fill painting 
 
 ## Pi OS
 
-Prepare an SD card with a modern, fresh Raspberry Pi OS installation. [Raspberry Pi OS installation instructions here.](../instructions/piosinstallation) Make sure to use ```nuclear``` (case sensitive) as the username. Insert the SD card into the Pi, then begin assembling the timer.
+Prepare an SD card with a modern, fresh Raspberry Pi OS installation. [Raspberry Pi OS installation instructions here.](../instructions/piosinstallation.md) Make sure to use ```nuclear``` (case sensitive) as the username. Insert the SD card into the Pi, then begin assembling the timer.
 
 ## RX Installation
 
@@ -87,7 +87,7 @@ Start by tinning only one pad of each receiver footprint with solder. Align all 
 
 Make sure the timer is powered with the XT60. If you power the Pi directly, the rest of the timer will not have power and that will cause problems.
 
-SSH to the Pi. Use [this guide](ssh) if you're unfamiliar with SSH.
+SSH to the Pi. Use [this guide](ssh.md) if you're unfamiliar with SSH.
 
 Run this command, which will download and run these scripts
 
@@ -103,11 +103,11 @@ To disable the nuclear/NuclearHazard wifi, run
 
 ```sudo systemctl disable hotspot.service && sudo reboot```.
 
-The default passwords are on the [RotorHazard Usage](../rhusage/rhusage) page.
+The default passwords are on the [RotorHazard Usage](../rhusage/rhusage.md) page.
 
 # Alternative Software Setup (Method 2/2)
 
-If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash).
+If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash.md).
 
 # Extra Instructions (if needed)
 

@@ -17,7 +17,7 @@ These are large files so they may take a while to download.
 
 ### Recommended
 
-A pre-built image for RotorHazard 4.5.0 is coming. Until then, the quickest way to the newest version is [Method 1 on the kit instructions page](../instructions/kitinstructions): flash a fresh Raspberry Pi OS card and run the setup script, which installs RotorHazard 4.5.0.
+A pre-built image for RotorHazard 4.5.0 is coming. Until then, the quickest way to the newest version is [Method 1 on the kit instructions page](../instructions/kitinstructions.md): flash a fresh Raspberry Pi OS card and run the setup script, which installs RotorHazard 4.5.0.
 
 ### Old Versions
 

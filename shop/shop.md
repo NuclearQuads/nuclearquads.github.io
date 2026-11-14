@@ -987,8 +987,8 @@ I only ship to countries listed at checkout, due to delivery reliability and pac
 
 ### Which timer should I buy?
 
-- **NuclearHazard Fission Kit** — the cheapest way to get a timer. You add your own Raspberry Pi, SD card, RX5808 receivers, and 3D-printed case. Follow the [kit instructions](../instructions/kitinstructions) (an [assembly video](https://www.youtube.com/watch?v=tM1rbcJIsiM) is included).
-- **NuclearHazard Fission - Complete** — pre-assembled and tested, in 4 or 8 channel versions with your choice of Pi 4 or Pi 5 and RAM size. Ships ready to race; see the [RotorHazard Usage page](../rhusage/rhusage) for default logins.
+- **NuclearHazard Fission Kit** — the cheapest way to get a timer. You add your own Raspberry Pi, SD card, RX5808 receivers, and 3D-printed case. Follow the [kit instructions](../instructions/kitinstructions.md) (an [assembly video](https://www.youtube.com/watch?v=tM1rbcJIsiM) is included).
+- **NuclearHazard Fission - Complete** — pre-assembled and tested, in 4 or 8 channel versions with your choice of Pi 4 or Pi 5 and RAM size. Ships ready to race; see the [RotorHazard Usage page](../rhusage/rhusage.md) for default logins.
 - **NuclearCounter** — a compact solo counter. Use it as a RotorHazard USB node or standalone with the [StarForge](https://github.com/RaceFPV/StarForgeOS) project.
 
 ### How much RAM do I need?
@@ -1013,7 +1013,7 @@ To build a Fission as cheaply as possible, get the kit (see the live price above
 
 ### Where do I get help after buying?
 
-The [Kit Instructions](../instructions/kitinstructions), [Troubleshooting](../troubleshooting/troubleshooting), and [RotorHazard Usage](../rhusage/rhusage) pages cover setup, common problems, and daily operation. For anything not covered there, the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> is the best place to ask.
+The [Kit Instructions](../instructions/kitinstructions.md), [Troubleshooting](../troubleshooting/troubleshooting.md), and [RotorHazard Usage](../rhusage/rhusage.md) pages cover setup, common problems, and daily operation. For anything not covered there, the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> is the best place to ask.
 
 ## Etsy Store:
 

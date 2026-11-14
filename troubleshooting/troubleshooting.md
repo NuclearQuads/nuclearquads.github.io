@@ -65,7 +65,7 @@ Since the Pi 5 has a built-in RTC, the RTC battery slot on the board has been re
 
 If your timer powers on and beeps but doesn't let you access the webpage after connecting to the wifi, something is likely corrupted and is stopping the server from starting.
 
-To see what the problem is, you'll need to [SSH to the Pi](../instructions/ssh).
+To see what the problem is, you'll need to [SSH to the Pi](../instructions/ssh.md).
 
 Connect your computer to the nuclear/NuclearHazard wifi network, open PuTTY, and connect like shown in this picture.
 
@@ -75,4 +75,4 @@ To check whether the server is started or what errors are stopping it do `sudo s
 
 To clear the RotorHazard database (in case it's become corrupted) to `rm RotorHazard/src/server/database.db`. Then restart the timer. This will remove any pilots, events, heats, classes, etc that you've set up.
 
-If it's still not working, follow the instructions to [reflash your SD card](../troubleshooting/flash).
+If it's still not working, follow the instructions to [reflash your SD card](../troubleshooting/flash.md).

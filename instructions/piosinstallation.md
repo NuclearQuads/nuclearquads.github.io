@@ -25,6 +25,6 @@ Some of the "Customization" options are necessary for the scripts and instructio
 
 ![Hostname](../images/hostname.PNG)
 
-![Username](../images/username.PNG)
+![Username](../images/username.PNG.jpg)
 
-![SSH](../images/ssh.PNG)
+![SSH](../images/ssh.PNG.jpg)

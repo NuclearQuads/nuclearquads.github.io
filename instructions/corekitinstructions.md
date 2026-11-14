@@ -8,7 +8,7 @@ permalink: /instructions/corekitinstructions/
 # NuclearHazard Core Kit Hardware Setup
 
 ## Troubleshooting
-Having trouble with your NuclearHazard timer? Look for your issue [Troubleshooting](../troubleshooting/troubleshooting) page. If your problem isn't listed, search or ask on the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> for the best response.
+Having trouble with your NuclearHazard timer? Look for your issue [Troubleshooting](../troubleshooting/troubleshooting.md) page. If your problem isn't listed, search or ask on the <a href="https://discord.gg/ANKd2pzBKH" target="_blank">RotorHazard discord</a> for the best response.
 
 ## Required Parts
 
@@ -37,7 +37,7 @@ Print with support only on the completely horizontal overhangs of the case. The 
 
 ## Pi OS
 
-Prepare an SD card with a modern, fresh Raspberry Pi OS installation. [Raspberry Pi OS installation instructions here.](../instructions/piosinstallation) Make sure to use NuclearHazard as the username for easy setup later. Insert the SD card into the Pi, then begin assembling the timer.
+Prepare an SD card with a modern, fresh Raspberry Pi OS installation. [Raspberry Pi OS installation instructions here.](../instructions/piosinstallation.md) Make sure to use NuclearHazard as the username for easy setup later. Insert the SD card into the Pi, then begin assembling the timer.
 
 ## Pi/Case Installation
 
@@ -59,7 +59,7 @@ If the RXs are not recognized by RotorHazard, wiggle the carrier cards and repow
 
 Make sure the timer is powered with the XT60. If you power the Pi directly, the rest of the timer will not have power and that will cause problems.
 
-SSH to the Pi. Use [this guide](ssh) if you're unfamiliar with SSH.
+SSH to the Pi. Use [this guide](ssh.md) if you're unfamiliar with SSH.
 
 Run this command, which will download and run this script
 ```curl -sL https://nuclearquads.github.io/files/nhpisetup.sh | bash -s nuclearwifi```
@@ -67,11 +67,11 @@ Run this command, which will download and run this script
 Or this one which will disable the NuclearHazard wifi network
 ```curl -sL https://nuclearquads.github.io/files/nhpisetup.sh | bash```
 
-The default passwords are on the [RotorHazard Usage](../rhusage/rhusage) page.
+The default passwords are on the [RotorHazard Usage](../rhusage/rhusage.md) page.
 
 # Alternative Software Setup (Method 2/2)
 
-If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash).
+If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash.md).
 
 # Extra Instructions (if needed)
 
