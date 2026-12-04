@@ -36,8 +36,8 @@ Make NuclearHazard image (v4.5.1, current method - build script lives on llpc at
     chroot via qemu-user-static: apt installs, RotorHazard to /opt/RotorHazard (pinned version), python venv (--system-site-packages) + pip deps
     bakes config template (LED_COUNT 100, hue/sat, timerName, GPIO 19 shutdown) at /opt/nh/config-template.json
     first boot (nhfirstboot.service): finds the first human user (uid>=1000), writes rotorhazard.service drop-in
-      (User + WorkingDirectory + RHDATA env), seeds ~/rh-data/config.json and ~/wifi_config.txt, one-shot migrate
-      from old /home/nuclear/rh-data if present; internal 'rhserver' fallback user only when no human user exists
+      (User) + /etc/default/rotorhazard, seeds ~/rh-data (owned by the user!) and ~/wifi_config.txt; internal
+      'rhserver' fallback user only when no human user exists; rotorhazard.service Requires=nhfirstboot
     hotspot.service (nuclear/NuclearHazard AP fallback), udev node-perms, tty disable, config.txt/cmdline tidy
     pishrink -a, then xz -9 -T2 (do NOT use -T$(nproc): OOM-killed on a busy machine)
   release:
