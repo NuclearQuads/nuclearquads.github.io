@@ -7,6 +7,8 @@ permalink: /instructions/piosinstallation/
 
 # Pi OS Setup
 
+This page is for the setup-**script** method, which needs a vanilla Raspberry Pi OS card. If you are using the pre-built NuclearHazard image in Raspberry Pi Imager (recommended - see the [flashing page](../troubleshooting/flash.md)), skip this page entirely.
+
 ![Pi Imager](../images/pi_imager.PNG)
 
 Use the following instructions to flash the SD card with <a href="https://www.raspberrypi.com/software/" target="_blank">Raspberry Pi imager</a>.

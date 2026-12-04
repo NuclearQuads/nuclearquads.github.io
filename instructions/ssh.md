@@ -7,6 +7,8 @@ permalink: /instructions/ssh/
 
 # Connecting to Raspberry Pi via SSH
 
+On the pre-built 4.5.1-and-newer image, log in with the username and password **you** chose in Raspberry Pi Imager (there is no default SSH account). The instructions below apply to older images and script-based installs.
+
 ## Windows (using PuTTY)
 
 1. Download <a href="https://www.putty.org/" target="_blank">PuTTY</a> (You'll probably want the 64-bit x86 version on the downloads page)

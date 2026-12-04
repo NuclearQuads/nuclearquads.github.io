@@ -1,23 +1,53 @@
 ---
 layout: default
 title: Flash a NuclearHazard SD Card From Image
-description: Re-flash a NuclearHazard timer's SD card from a NuclearHazard SD image to restore a working, up-to-date state. Includes download links and Etcher steps.
+description: Put the NuclearHazard timer image on a Micro SD card with Raspberry Pi Imager (recommended) or a direct image download, then restore your timer to a working, up-to-date state.
 permalink: /troubleshooting/flash/
 ---
-
 # Flash NuclearHazard SD Card From Image
 
 This will erase all settings and data, but return your timer to a working, up-to-date state.
 
-## Downloads
+## Recommended: Raspberry Pi Imager (with the NuclearHazard image built in)
 
-[Etcher](https://etcher.balena.io/#download-etcher)
+[Raspberry Pi Imager](https://www.raspberrypi.com/software/) version 2 or newer can pull the NuclearHazard image straight from the internet, and it lets you set up your own username, password, WiFi, and SSH while flashing - the timer boots fully configured, no setup scripts needed.
 
-These are large files so they may take a while to download.
+1. Install and open **Raspberry Pi Imager**.
+2. Open its options menu and find **Content repository** (on a Mac it's under **APP OPTIONS**; on Windows it's in the menu at the top). Choose to **use a custom repository URL** and enter:
 
-### Recommended
+   `https://nuclearquads.com/os_list.json`
 
-A pre-built image for RotorHazard 4.5.0 is coming. Until then, the quickest way to the newest version is [Method 1 on the kit instructions page](../instructions/kitinstructions.md): flash a fresh Raspberry Pi OS card and run the setup script, which installs RotorHazard 4.5.0.
+3. Click **CHOOSE OS** - **NuclearHazard 4.5.1** will now be in the list. Select it.
+4. Click **CHOOSE SD CARD** and select your SD card (8GB or larger, do not select a system drive!).
+5. When it asks to apply OS customization (or use the edit option in the popup), set:
+   - **Hostname**: `rotorhazard` (recommended)
+   - **Username / password**: anything you like - this becomes your login for SSH and the timer
+   - **SSH**: enabled (recommended)
+   - **WiFi**: your home network if you want (optional - the timer creates its own network if it has none)
+6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
+
+That's it. The first boot takes a minute or two longer than usual while the timer finishes setting itself up around your chosen username. The web page is at `http://rotorhazard.local` - sign in to RotorHazard with the default NuclearHazard passwords from the [RotorHazard Usage](../rhusage/rhusage.md) page; your SSH login is the username and password you picked in the Imager.
+
+### Direct download (no Pi Imager repository)
+
+If you prefer to download the image file yourself:
+
+[NuclearHazard 4.5.1 SD Card Image (nh451.img.xz)](https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.5.1/nh451.img.xz)
+
+Flash the `.img.xz` file as-is (no need to extract unless your tool errors). Raspberry Pi Imager's **Use Custom** option can flash this file directly and still offers the username/WiFi customization above. Plain flashers like [Etcher](https://etcher.balena.io/#download-etcher) cannot set a username, and the timer then boots with no SSH login - use Raspberry Pi Imager if you want SSH access.
+
+### How to flash with Etcher
+
+- Connect your Pi SD card to your computer
+- Install and open Etcher (On a Mac, open it from a Finder window by right clicking and selecting "open")
+- Select "Flash from file"
+- Browse for the downloaded SD card image and open it (No need to extract unless error)
+- Select "Select target"
+- Click the check box next to your SD card then click the "Select 1" button (Do not select a "system drive"!)
+- Click the "Flash!" button
+- Wait somewhere between 2-10 minutes for it to finish
+
+If Etcher has an error about the image being corrupt, unzip it first, then flash from the extracted file
 
 ### Old Versions
 
@@ -27,19 +57,6 @@ A pre-built image for RotorHazard 4.5.0 is coming. Until then, the quickest way 
 
 <a href="https://drive.google.com/file/d/1YLG11zD9N2XQsYEvpHgl5F2llO-r19B6/view" target="_blank">Old: NuclearHazard 4.2.1 SD Card Image</a>
 
-<a href="https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.3.0/nh430.img.zip" target="_blank">NuclearHazard 4.3.0 SD Card Image</a>
+<a href="https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.3.0/nh430.img.zip" target="_blank">Old: NuclearHazard 4.3.0 SD Card Image</a>
 
 I will create images for new RotorHazard releases as soon as I can.
-
-## How to flash
-
-- Connect your Pi SD card to your computer
-- Install and open Etcher (On a Mac, open it from a Finder window by right clicking and selecting "open")
-- Select "Flash  from file"
-- Browse for the downloaded SD card image and open it (No need to extract unless error)
-- Select "Select target"
-- Click the check box next to your SD card then click the "Select 1" button (Do not select a "system drive"!)
-- Click the "Flash!" button
-- Wait somewhere between 2-10 minutes for it to finish
-
-If Etcher has an error about the image being corrupt, unzip it first, then flash from the extracted file

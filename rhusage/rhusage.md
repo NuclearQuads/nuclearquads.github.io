@@ -31,6 +31,8 @@ For pre-built installs with RotorHazard version 4.4 and newer, use these:
     - Username: `nuclear`
     - Password: `nuclearhazard`
 
+On the pre-built 4.5.1-and-newer image, the SSH login is the username and password **you** chose in Raspberry Pi Imager (there is no default SSH account). The Wifi hotspot and RH Admin logins above stay the same.
+
 For older pre-built installs, use these:
 
 - Wifi:

@@ -29,46 +29,24 @@ Testing List (Try on Pi Zero 2, Pi 3, Pi 4, Pi 5)
   NuclearHazard wifi works
   Home wifi works
 
-Make small image:
-  paste this into cli
-  ```
-  sudo bash -c '
-  cat > /usr/local/sbin/expand-rootfs.sh << '"'"'EOF'"'"'
-  #!/bin/bash
-  DEV=$(findmnt -n -o SOURCE /)
-  DISK=$(lsblk -no PKNAME "$DEV")
-  PART=$(echo "$DEV" | grep -o "[0-9]*$")
-  growpart /dev/$DISK $PART
-  resize2fs $DEV
-  systemctl disable expand-rootfs.service
-  rm /etc/systemd/system/expand-rootfs.service /usr/local/sbin/expand-rootfs.sh
-  systemctl daemon-reload
-  EOF
-  chmod +x /usr/local/sbin/expand-rootfs.sh
-  cat > /etc/systemd/system/expand-rootfs.service << '"'"'EOF'"'"'
-  [Unit]
-  Description=Expand root filesystem
-  After=local-fs.target
-  [Service]
-  Type=oneshot
-  ExecStart=/usr/local/sbin/expand-rootfs.sh
-  [Install]
-  WantedBy=multi-user.target
-  EOF
-  systemctl daemon-reload && systemctl enable expand-rootfs.service
-  '
-  ```
-
-  make .img from sd card
-  place image on shared drive
-  from ubuntu:
-    wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh
-    chmod +x pishrink.sh
-    sudo mv pishrink.sh /usr/local/bin
-    sudo ./pishrink.sh -aZ /media/inferno/nh\ images/nh430.img /media/inferno/nh\ images/nh430shrink.img
-  flash to sd card with etcher
-  upload to google drive
-  update link on website
+Make NuclearHazard image (v4.5.1, current method - build script lives on llpc at ~/nh-image-build/build_nhimage.sh):
+  base = latest official Raspberry Pi OS Lite 64-bit (arm64) .img.xz from raspberrypi.org - verify its sha256 first
+  the script does everything, resume-safe (stage markers inside the image at /opt/nh/stage-apt, stage-pip):
+    expand rootfs to 7G, delete the factory 'pi' user (keeps cloud-init-rpi so Pi Imager customization still works)
+    chroot via qemu-user-static: apt installs, RotorHazard to /opt/RotorHazard (pinned version), python venv (--system-site-packages) + pip deps
+    bakes config template (LED_COUNT 100, hue/sat, timerName, GPIO 19 shutdown) at /opt/nh/config-template.json
+    first boot (nhfirstboot.service): finds the first human user (uid>=1000), writes rotorhazard.service drop-in
+      (User + WorkingDirectory + RHDATA env), seeds ~/rh-data/config.json and ~/wifi_config.txt, one-shot migrate
+      from old /home/nuclear/rh-data if present; internal 'rhserver' fallback user only when no human user exists
+    hotspot.service (nuclear/NuclearHazard AP fallback), udev node-perms, tty disable, config.txt/cmdline tidy
+    pishrink -a, then xz -9 -T2 (do NOT use -T$(nproc): OOM-killed on a busy machine)
+  release:
+    gh release create RH<ver> nh451.img.xz -R NuclearQuads/nuclearquads.github.io
+    regenerate os_list.json with ~/nh-image-build/make_os_list.sh (real sizes + sha256s of the final files),
+      devices block copied from the official os_list_imagingutility_v4.json; commit at repo root
+    update the version/links in flash.md; verify every curl link uses -sL (CNAME redirects!)
+  test before publishing: flash to a card, first boot, check rotorhazard.service runs as the chosen user,
+    RH serves, 1 RX node seen, hotspot + RH admin defaults work
 
 SD Card Testing:
   sudo apt update && sudo apt install agnostics -y

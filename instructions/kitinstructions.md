@@ -61,7 +61,7 @@ Print without support. If you have a multi-color printer, use the fill painting 
 
 ## Pi OS
 
-Prepare an SD card with a modern, fresh Raspberry Pi OS installation. [Raspberry Pi OS installation instructions here.](../instructions/piosinstallation.md) Make sure to use ```nuclear``` (case sensitive) as the username. Insert the SD card into the Pi, then begin assembling the timer.
+Prepare an SD card either with the pre-built NuclearHazard image using Raspberry Pi Imager ([flashing instructions here](../troubleshooting/flash.md)) - you can pick any username - or with a fresh vanilla Raspberry Pi OS installation ([installation instructions here](../instructions/piosinstallation.md)) for the script-based setup below, in which case the username must be ```nuclear``` (case sensitive). Insert the SD card into the Pi, then begin assembling the timer.
 
 ## RX Installation
 
@@ -85,6 +85,12 @@ Start by tinning only one pad of each receiver footprint with solder. Align all 
 
 # NuclearHazard Fission Kit Software Setup (Method 1/2)
 
+If you flashed the SD card with the NuclearHazard image through Raspberry Pi Imager (recommended - see the [flashing page](../troubleshooting/flash.md)), there is nothing to install: power on the timer, wait a minute or two for the first boot, and open `http://rotorhazard.local`. Your SSH login is the username and password you set in the Imager.
+
+# NuclearHazard Fission Kit Software Setup (Method 2/2)
+
+If you flashed a fresh vanilla Raspberry Pi OS card instead, this script installs and configures RotorHazard (including the NuclearHazard WiFi network).
+
 Make sure the timer is powered with the XT60. If you power the Pi directly, the rest of the timer will not have power and that will cause problems.
 
 SSH to the Pi. Use [this guide](ssh.md) if you're unfamiliar with SSH.
@@ -104,10 +110,6 @@ To disable the nuclear/NuclearHazard wifi, run
 ```sudo systemctl disable hotspot.service && sudo reboot```.
 
 The default passwords are on the [RotorHazard Usage](../rhusage/rhusage.md) page.
-
-# Alternative Software Setup (Method 2/2)
-
-If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash.md).
 
 # Extra Instructions (if needed)
 

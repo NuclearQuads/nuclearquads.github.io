@@ -57,6 +57,12 @@ If the RXs are not recognized by RotorHazard, wiggle the carrier cards and repow
 
 # NuclearHazard Core Kit Software Setup (Method 1/2)
 
+If you flashed the SD card with the NuclearHazard image through Raspberry Pi Imager (recommended - see the [flashing page](../troubleshooting/flash.md)), there is nothing to install: power on the timer, wait a minute or two for the first boot, and open `http://rotorhazard.local`. Your SSH login is the username and password you set in the Imager.
+
+# NuclearHazard Core Kit Software Setup (Method 2/2)
+
+If you flashed a fresh vanilla Raspberry Pi OS card instead, this script installs and configures RotorHazard.
+
 Make sure the timer is powered with the XT60. If you power the Pi directly, the rest of the timer will not have power and that will cause problems.
 
 SSH to the Pi. Use [this guide](ssh.md) if you're unfamiliar with SSH.
@@ -68,10 +74,6 @@ Or this one which will disable the NuclearHazard wifi network
 ```curl -sL https://nuclearquads.github.io/files/nhpisetup.sh | bash```
 
 The default passwords are on the [RotorHazard Usage](../rhusage/rhusage.md) page.
-
-# Alternative Software Setup (Method 2/2)
-
-If you'd rather download a pre-made OS image and flash it to the SD card, follow the instructions [here](../troubleshooting/flash.md).
 
 # Extra Instructions (if needed)
 
