@@ -22,7 +22,7 @@ This will erase all settings and data, but return your timer to a working, up-to
 5. When it asks to apply OS customization (or use the edit option in the popup), set:
    - **Hostname**: `rotorhazard` (recommended)
    - **Username / password**: anything you like - this becomes your login for SSH and the timer
-   - **SSH**: enabled (recommended - the NuclearHazard image turns SSH on by default anyway)
+   - **SSH**: check this box - it is what sets up password login, so without it you cannot SSH in with your chosen password
    - **WiFi**: your home network if you want (optional - the timer creates its own network if it has none)
 6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
 
