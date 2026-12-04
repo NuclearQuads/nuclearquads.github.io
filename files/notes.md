@@ -40,6 +40,8 @@ Make NuclearHazard image (v4.5.1, current method - build script lives on llpc at
       'rhserver' fallback user only when no human user exists; rotorhazard.service Requires=nhfirstboot
     hotspot.service (nuclear/NuclearHazard AP fallback), udev node-perms, tty disable, config.txt/cmdline tidy
     pishrink -a, then xz -9 -T2 (do NOT use -T$(nproc): OOM-killed on a busy machine)
+    once hashed, do NOT mount the raw image again - mounting dirties the ext4 superblock and changes the
+      image's sha256; verify artifacts with `xz -dc nh451.img.xz | sha256sum` against the json instead
   release:
     gh release create RH<ver> nh451.img.xz -R NuclearQuads/nuclearquads.github.io
     regenerate os_list.json with ~/nh-image-build/make_os_list.sh (real sizes + sha256s of the final files),
