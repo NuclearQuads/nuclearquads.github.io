@@ -22,7 +22,7 @@ This will erase all settings and data, but return your timer to a working, up-to
 5. When it asks to apply OS customization (or use the edit option in the popup), set:
    - **Hostname**: `rotorhazard` (recommended)
    - **Username / password**: anything you like - this becomes your login for SSH and the timer
-   - **SSH**: enabled (recommended)
+   - **SSH**: enabled (recommended - the NuclearHazard image turns SSH on by default anyway)
    - **WiFi**: your home network if you want (optional - the timer creates its own network if it has none)
 6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
 
@@ -34,7 +34,7 @@ If you prefer to download the image file yourself:
 
 [NuclearHazard 4.5.1 SD Card Image (nh451.img.xz)](https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.5.1/nh451.img.xz)
 
-Flash the `.img.xz` file as-is (no need to extract unless your tool errors). Raspberry Pi Imager's **Use Custom** option can flash this file directly and still offers the username/WiFi customization above. Plain flashers like [Etcher](https://etcher.balena.io/#download-etcher) cannot set a username, and the timer then boots with no SSH login - use Raspberry Pi Imager if you want SSH access.
+Flash the `.img.xz` file as-is (no need to extract unless your tool errors). Raspberry Pi Imager's **Use Custom** option can flash this file directly and still offers the username/WiFi customization above. Plain flashers like [Etcher](https://etcher.balena.io/#download-etcher) cannot set a username - the timer boots with SSH on but no account to log into, so use Raspberry Pi Imager.
 
 ### How to flash with Etcher
 
