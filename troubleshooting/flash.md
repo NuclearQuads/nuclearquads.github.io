@@ -34,7 +34,7 @@ If you prefer to download the image file yourself:
 
 [NuclearHazard 4.5.1 SD Card Image (nh451.img.xz)](https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.5.1/nh451.img.xz)
 
-Flash the `.img.xz` file as-is (no need to extract unless your tool errors). Raspberry Pi Imager's **Use Custom** option can flash this file directly and still offers the username/WiFi customization above. Plain flashers like [Etcher](https://etcher.balena.io/#download-etcher) cannot set a username - the timer boots with SSH on but no account to log into, so use Raspberry Pi Imager.
+Flash the `.img.xz` file as-is (no need to extract unless your tool errors). Note that Raspberry Pi Imager's **Use Custom** option does NOT offer the username/WiFi setup screens for a manually downloaded file - only the repository method above does. Plain flashers like [Etcher](https://etcher.balena.io/#download-etcher) cannot set a username either - the timer boots with SSH on but no account to log into. Use the repository method (steps 1-3 above) to get a fully configured card.
 
 ### How to flash with Etcher
 
