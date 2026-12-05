@@ -27,7 +27,7 @@ This will erase all settings and data, but return your timer to a working, up-to
    - **Locale / keyboard / Pi Connect**: leave at defaults unless you need them
 6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
 
-That's it. The first boot takes a minute or two longer than usual while the timer finishes setting itself up around your chosen username. The web page is at `http://rotorhazard.local:5000`. With no WiFi configured (or when your saved network isn't in reach at the track) the timer brings up its own network: SSID **nuclear**, password **nuclearhazard** - join it from your phone or laptop and open `http://rotorhazard.local:5000`.
+That's it. The first boot takes a minute or two longer than usual while the timer finishes setting itself up around your chosen username. The web page is at `http://rotorhazard.local` (the timer forwards port 80 to RotorHazard; `:5000` also works). With no WiFi configured (or when your saved network isn't in reach at the track) the timer brings up its own network: SSID **nuclear**, password **nuclearhazard** - join it from your phone or laptop and open `http://rotorhazard.local`.
 
 ### Direct download (no Pi Imager repository)
 
