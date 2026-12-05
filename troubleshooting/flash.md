@@ -23,7 +23,7 @@ This will erase all settings and data, but return your timer to a working, up-to
    - **Hostname**: `rotorhazard` (recommended - gives you `http://rotorhazard.local`)
    - **Username / password**: anything you like - this becomes the timer's system account and your **SSH** login. RotorHazard's own web sign-in stays at its defaults (see [RotorHazard Usage](../rhusage/rhusage.md))
    - **SSH**: check this box - it is what enables password login, so without it you cannot SSH in with your chosen password
-   - **WiFi**: your home network if you want, including the **WLAN country** - the timer joins it like stock Raspberry Pi OS would. Leave blank for a race-day card
+   - **WiFi**: your home network if you want, including the **WLAN country** - the timer joins it like stock Raspberry Pi OS would. Leave blank to have the Pi create a WiFi hotspot
    - **Locale / keyboard / Pi Connect**: leave at defaults unless you need them
 6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
 
