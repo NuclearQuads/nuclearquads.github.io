@@ -20,13 +20,14 @@ This will erase all settings and data, but return your timer to a working, up-to
 3. Click **CHOOSE OS** - **NuclearHazard 4.5.1** will now be in the list. Select it.
 4. Click **CHOOSE SD CARD** and select your SD card (8GB or larger, do not select a system drive!).
 5. When it asks to apply OS customization (or use the edit option in the popup), set:
-   - **Hostname**: `rotorhazard` (recommended)
-   - **Username / password**: anything you like - this becomes your login for SSH and the timer
-   - **SSH**: check this box - it is what sets up password login, so without it you cannot SSH in with your chosen password
-   - **WiFi**: your home network if you want (optional - the timer creates its own network if it has none)
+   - **Hostname**: `rotorhazard` (recommended - gives you `http://rotorhazard.local`)
+   - **Username / password**: anything you like - this becomes the timer's system account and your **SSH** login. RotorHazard's own web sign-in stays at its defaults (see [RotorHazard Usage](../rhusage/rhusage.md))
+   - **SSH**: check this box - it is what enables password login, so without it you cannot SSH in with your chosen password
+   - **WiFi**: your home network if you want, including the **WLAN country** - the timer joins it like stock Raspberry Pi OS would. Leave blank for a race-day card
+   - **Locale / keyboard / Pi Connect**: leave at defaults unless you need them
 6. Click **WRITE**, wait for it to finish, then put the card in the timer and power it on.
 
-That's it. The first boot takes a minute or two longer than usual while the timer finishes setting itself up around your chosen username. The web page is at `http://rotorhazard.local` - sign in to RotorHazard with the default NuclearHazard passwords from the [RotorHazard Usage](../rhusage/rhusage.md) page; your SSH login is the username and password you picked in the Imager.
+That's it. The first boot takes a minute or two longer than usual while the timer finishes setting itself up around your chosen username. The web page is at `http://rotorhazard.local:5000`. With no WiFi configured (or when your saved network isn't in reach at the track) the timer brings up its own network: SSID **nuclear**, password **nuclearhazard** - join it from your phone or laptop and open `http://rotorhazard.local:5000`.
 
 ### Direct download (no Pi Imager repository)
 
