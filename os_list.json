@@ -100,7 +100,7 @@
             "url": "https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.5.1/nh451.img.xz",
             "extract_size": 3756352000,
             "image_download_size": 787224668,
-            "extract_sha256": "ff9f3ccaeb9723b8c37e835273e13b2510b1bbe92e2bdb9ab29c36f22abf472a",
+            "extract_sha256": "cd1a7a75c9b7cabce554bd3f201bd34b866532531b8db7a11c519580637d5b20",
             "init_format": "cloudinit-rpi",
             "release_date": "2026-12-23",
             "icon": "https://downloads.raspberrypi.com/raspios_arm64/Raspberry_Pi_OS_(64-bit).png",
@@ -111,7 +111,8 @@
             ],
             "capabilities": [
                 "rpi_connect"
-            ]
+            ],
+            "image_download_sha256": "ff9f3ccaeb9723b8c37e835273e13b2510b1bbe92e2bdb9ab29c36f22abf472a"
         }
     ]
 }
