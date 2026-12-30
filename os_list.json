@@ -99,10 +99,10 @@
             "description": "NuclearHazard FPV racing timer (RotorHazard 4.5.1, pre-configured). Set your own username, password, WiFi and options as usual.",
             "url": "https://github.com/NuclearQuads/nuclearquads.github.io/releases/download/RH4.5.1/nh451.img.xz",
             "extract_size": 3756352000,
-            "image_download_size": 787224668,
+            "image_download_size": 775884080,
             "extract_sha256": "cd1a7a75c9b7cabce554bd3f201bd34b866532531b8db7a11c519580637d5b20",
             "init_format": "cloudinit-rpi",
-            "release_date": "2026-12-23",
+            "release_date": "2026-12-30",
             "icon": "https://downloads.raspberrypi.com/raspios_arm64/Raspberry_Pi_OS_(64-bit).png",
             "devices": [
                 "pi5-64bit",
@@ -112,7 +112,7 @@
             "capabilities": [
                 "rpi_connect"
             ],
-            "image_download_sha256": "ff9f3ccaeb9723b8c37e835273e13b2510b1bbe92e2bdb9ab29c36f22abf472a"
+            "image_download_sha256": "b43126312ed4dc85732c07446daeb7e525d615609f43e2122aad1181c2eb400b"
         }
     ]
 }
